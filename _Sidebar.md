@@ -1,0 +1,1 @@
+* [Functions](https://github.com/justintadlock/hybrid-core/wiki/Functions)
