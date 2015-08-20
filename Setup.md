@@ -10,7 +10,7 @@ Let's assume you're creating a WordPress theme called "Super Mario".  You should
 
 Within your `super-mario` folder, you need to add the framework folder.  When you downloaded it, you should've gotten a folder (after unzipping it) called `hybrid-core` with other folders and files within it.  Add this `hybrid-core` folder into your theme.
 
-<p class="alert">You can technically change the `hybrid-core` folder name to anything you like or leave it the same.  Personally, I like calling it `library`.  Just be sure any references you make to it are correct.</p>
+You can technically change the `hybrid-core` folder name to anything you like or leave it the same.  Personally, I like calling it `library`.  Just be sure any references you make to it are correct.
 
 ## Loading the framework
 
