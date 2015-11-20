@@ -110,7 +110,7 @@ This entire tutorial has been about keeping your code organized so that you can 
 	function super_mario_theme_setup() {
 		
 		// Add support for the template hierarchy.
-		add_theme_support( 'hybrid-core-widgets' );
+		add_theme_support( 'hybrid-core-template-hierarchy' );
 	
 		// Add theme support for WordPress features.
 		add_theme_support( 'automatic-feed-links' );
